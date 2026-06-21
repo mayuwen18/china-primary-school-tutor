@@ -1,0 +1,4 @@
+interface:
+  display_name: "中国小学生辅导"
+  short_description: "面向中国小学一至六年级的启发式作业讲解、错题分析与学习辅导"
+  default_prompt: "使用 $china-primary-school-tutor 按学生年级和教材语境逐步引导解决这道题，不要直接代写答案。"
